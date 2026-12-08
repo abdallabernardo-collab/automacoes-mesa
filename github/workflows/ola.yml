@@ -1,0 +1,8 @@
+name: Olá
+on:
+  workflow_dispatch:        # cria um botão "Run workflow"
+jobs:
+  teste:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "Minha primeira automação funcionou"
